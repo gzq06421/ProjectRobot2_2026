@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Face data (personal/biometric) - never commit
+code/pc/face_db.npz
+code/pc/face_hashes.json
+code/pc/face_db_hashes.json
+code/pc/*.npy
+code/pc/*.npz
+*.pkl
+
+# Large downloaded models
+code/pc/models/*.onnx
+
+# Office temp files
+~$*
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
