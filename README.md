@@ -1,4 +1,4 @@
-# Project Robot2: Using Agile with micro:bit Robot - Face Recognition
+﻿# Project Robot2: Using Agile with micro:bit Robot - Face Recognition
 
 Project Semester 5 coursework.  The project extends the micro:bit robot from
 Project 4 with three functions:
@@ -69,9 +69,9 @@ the course permits redistribution, then commit them.
 
 ## Links
 
-- GitHub repository: <https://github.com/[username]/ProjectRobot2_2026>
+- GitHub repository: <https://github.com/gzq06421/ProjectRobot2_2026>
 - Demo video: <[Bilibili video URL]>
-- Portfolio: <https://[username].github.io/ProjectRobot2_2026/portfolio/>
+- Portfolio: <https://gzq06421.github.io/ProjectRobot2_2026/portfolio/>
 
 Replace the bracketed placeholders before submission.
 

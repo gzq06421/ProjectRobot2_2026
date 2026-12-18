@@ -18,13 +18,13 @@ repository root is required for the images and the report links to work.
 
 ## Replace before publishing
 
-- `[username]` in the GitHub and portfolio links.
 - `[Bilibili video URL]` in the project section.
 - `[year]` in the education section.
 - `[Previous project]` and `[Internship / volunteering / society]`.
-- `[email]` and the LinkedIn URL.
 - The robot photo placeholder in `../assets/photos/photo_robot_setup.png`.
 - The name, degree and dates if your details differ.
+
+The GitHub and email links are already set to `gzq06421` and `1923262754@qq.com`.
 
 Do not add participants' faces, the face database, the protected JSON with real names or
 anything you do not have permission to publish.
