@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio and CV of Eadric, Semester 5 IoT student at NUIST/SETU.">
+  <title>Eadric | IoT &amp; Embedded Systems Portfolio</title>
+  <style>
+    :root {
+      --navy: #1f3864;
+      --blue: #2e75b6;
+      --orange: #ed7d31;
+      --ink: #1f2430;
+      --muted: #5b6472;
+      --paper: #ffffff;
+      --soft: #f2f5fa;
+      --line: #d9e2f3;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--soft);
+      line-height: 1.6;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #284b7f 60%, #2e75b6 100%);
+      color: #fff;
+      padding: 54px 0 44px;
+    }
+    .eyebrow { letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: #bdd7ee; margin: 0 0 8px; }
+    header h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 12px; }
+    header p { max-width: 760px; color: #dbe8f7; margin: 0 0 18px; }
+    .tagline { font-weight: 600; color: #fff; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; padding: 0; list-style: none; }
+    .badges li { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); padding: 7px 12px; border-radius: 999px; font-size: .86rem; }
+    nav { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+    nav .wrap { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 8px; padding-bottom: 8px; }
+    nav a { padding: 8px 12px; border-radius: 999px; color: var(--navy); font-weight: 600; font-size: .92rem; }
+    nav a:hover { background: var(--soft); text-decoration: none; }
+    main { padding: 34px 0 60px; }
+    section { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; margin: 22px 0; }
+    section h2 { color: var(--navy); margin: 0 0 14px; font-size: 1.5rem; }
+    section h3 { color: var(--navy); margin: 22px 0 8px; font-size: 1.12rem; }
+    .lead { font-size: 1.06rem; color: #374151; margin-top: 0; }
+    .grid { display: grid; gap: 18px; }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: #fff; }
+    .card h3 { margin-top: 0; }
+    .tag { display: inline-block; font-size: .76rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); background: #eaf2fc; border-radius: 999px; padding: 4px 9px; margin-bottom: 8px; }
+    .muted { color: var(--muted); }
+    .small { font-size: .88rem; }
+    ul.clean { padding-left: 1.1rem; margin: 8px 0; }
+    ul.clean li { margin: 5px 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 10px 0 0; list-style: none; }
+    .skills li { background: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: .86rem; color: #374151; }
+    .btn { display: inline-block; background: var(--navy); color: #fff; padding: 10px 14px; border-radius: 10px; font-weight: 700; margin: 8px 8px 0 0; }
+    .btn:hover { background: #16294a; text-decoration: none; }
+    .btn.outline { background: transparent; color: var(--navy); border: 2px solid var(--navy); }
+    .project { border-left: 6px solid var(--orange); }
+    .project h3 { margin-top: 0; }
+    .project-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 22px; align-items: start; }
+    figure { margin: 8px 0 0; }
+    figure img { width: 100%; border-radius: 12px; border: 1px solid var(--line); display: block; }
+    figcaption { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+    .timeline { border-left: 3px solid var(--line); padding-left: 18px; }
+    .timeline .item { position: relative; margin-bottom: 18px; }
+    .timeline .item::before { content: ""; position: absolute; left: -24px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: var(--orange); border: 2px solid #fff; }
+    .timeline h3 { margin: 0 0 2px; }
+    .link-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .link-row a { background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-weight: 600; }
+    .notice { background: #fff7ed; border: 1px solid #fed7aa; border-left: 6px solid var(--orange); border-radius: 12px; padding: 16px; }
+    .cv-table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    .cv-table th, .cv-table td { text-align: left; vertical-align: top; padding: 10px; border-bottom: 1px solid var(--line); }
+    .cv-table th { width: 24%; color: var(--navy); font-weight: 700; white-space: nowrap; }
+    footer { color: var(--muted); text-align: center; padding: 30px 0 44px; font-size: .9rem; }
+    @media (max-width: 780px) {
+      .two, .three, .project-grid { grid-template-columns: 1fr; }
+      header { padding-top: 40px; }
+      section { padding: 20px; }
+    }
+    @media print {
+      nav, .btn, .badges { display: none; }
+      body { background: #fff; }
+      section { border: none; padding: 0; margin: 12px 0; }
+      header { background: #fff; color: #000; padding: 0; }
+      header h1, header p, .eyebrow, .tagline { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Semester 5 · BSc Internet of Things</p>
+      <h1>Eadric</h1>
+      <p class="tagline">Embedded systems, edge AI and privacy-preserving IoT.</p>
+      <p>
+        I build small, understandable IoT prototypes that connect sensors, embedded devices
+        and machine learning. I care about privacy, honest testing and technology that helps
+        people rather than watches them.
+      </p>
+      <ul class="badges">
+        <li>NUIST / SETU</li>
+        <li>Python · MicroPython · C/C++ basics</li>
+        <li>micro:bit · K210 · OpenCV</li>
+        <li>Agile · Git</li>
+      </ul>
+    </div>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <div class="wrap">
+      <a href="#about">About</a>
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About</h2>
+      <p class="lead">
+        I am a Semester 5 Internet of Things student at NUIST/SETU. My interests are embedded
+        systems, edge AI, sensors and the social side of technology: who is affected, what data
+        is collected and whether the system can be trusted.
+      </p>
+      <div class="grid two">
+        <div class="card">
+          <span class="tag">What I do</span>
+          <h3>Prototype, test, explain</h3>
+          <p>
+            I enjoy taking a vague idea, turning it into a small working system, testing it in
+            realistic conditions and writing down what actually happened. My Project Robot2 work
+            combines a micro:bit robot, a K210 vision module and a Python/OpenCV testbed.
+          </p>
+        </div>
+        <div class="card">
+          <span class="tag">What I value</span>
+          <h3>Privacy, honesty, inclusion</h3>
+          <p>
+            Biometric systems affect people directly. I use consent, data minimisation, local
+            processing and clear limitations. I would rather report a limitation than pretend a
+            prototype is a product.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="project">
+      <span class="tag">Featured project</span>
+      <h2>Project Robot2: micro:bit Robot Face Recognition</h2>
+      <p class="lead">
+        A small vision-enabled robot that displays numbers on its LED matrix, recognises three
+        consenting faces and protects the recognised face label with a salted SHA-256 hash.
+      </p>
+      <div class="project-grid">
+        <div>
+          <h3>Problem</h3>
+          <p>
+            A classroom robot needs to show how face recognition works without sending biometric
+            data to the cloud or pretending to be a security product.
+          </p>
+          <h3>What I built</h3>
+          <ul class="clean">
+            <li>Micro:bit MicroPython program for LED numbers and UART reception.</li>
+            <li>K210 face-recognition path and an OpenCV YuNet/SFace testbed.</li>
+            <li>Face ID to LED number mapping for three faces, with unknown-face rejection.</li>
+            <li>Salted SHA-256 utility, protected JSON records and verification tests.</li>
+            <li>Scrum backlog, burndown charts and a Git repository with role branches.</li>
+          </ul>
+          <h3>Results</h3>
+          <p>
+            All three tasks worked in the demonstration. The robot displayed the matching number
+            for the three enrolled faces, and the hash utility produced and verified salted
+            hashes without storing plaintext labels in the protected file.
+          </p>
+          <h3>Limitations</h3>
+          <p class="small">
+            Only three faces; sensitivity to lighting and pose; no liveness detection; biometric
+            templates are not encrypted in the prototype. Hashing is not encryption and does not
+            replace a data protection impact assessment.
+          </p>
+          <div class="link-row">
+            <a href="https://github.com/[username]/ProjectRobot2_2026">GitHub repository</a>
+            <a href="../docs/Tech_Report_ProjectRobot2.pdf">Technical Report (PDF)</a>
+            <a href="[Bilibili video URL]">Demo video</a>
+          </div>
+        </div>
+        <div>
+          <figure>
+            <img src="../assets/photos/photo_robot_setup.png" alt="Placeholder for a photo of the micro:bit robot setup">
+            <figcaption>Robot setup photo. Replace this placeholder with your own image; do not show participants' faces without consent.</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/diagrams/architecture.png" alt="System architecture of the micro:bit robot, K210 vision module and laptop testbed">
+            <figcaption>System architecture: micro:bit + K210 + optional laptop testbed.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid three">
+        <div class="card">
+          <h3>Programming</h3>
+          <ul class="skills">
+            <li>Python</li><li>MicroPython</li><li>C/C++ basics</li><li>SQL basics</li><li>HTML/CSS</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Embedded &amp; IoT</h3>
+          <ul class="skills">
+            <li>micro:bit</li><li>K210</li><li>Sensors</li><li>UART</li><li>Motor control</li><li>Breadboarding</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Data &amp; AI</h3>
+          <ul class="skills">
+            <li>OpenCV</li><li>Face detection</li><li>Face recognition</li><li>SHA-256</li><li>Data protection basics</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Ways of working</h3>
+          <ul class="skills">
+            <li>Scrum</li><li>Git/GitHub</li><li>Technical writing</li><li>Teamwork</li><li>Testing</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Interests</h3>
+          <ul class="skills">
+            <li>Edge AI</li><li>Secure IoT</li><li>Privacy by design</li><li>Assistive technology</li><li>STEM education</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Languages</h3>
+          <ul class="skills">
+            <li>English</li><li>Chinese</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv">
+      <h2>Online CV</h2>
+      <p class="muted small">One-page version. The full PDF reports are linked from the project section.</p>
+      <table class="cv-table">
+        <tbody>
+          <tr>
+            <th>Profile</th>
+            <td>
+              Semester 5 IoT student at NUIST/SETU with hands-on experience in embedded systems,
+              edge AI, Python and Agile teamwork. Interested in privacy-preserving IoT and
+              human-centred technology.
+            </td>
+          </tr>
+          <tr>
+            <th>Education</th>
+            <td>
+              <strong>BSc Internet of Things</strong>, NUIST/SETU, Semester 5.<br>
+              <span class="muted">Coursework: embedded systems, sensors, programming, data, IoT projects. Expected graduation: [year].</span>
+            </td>
+          </tr>
+          <tr>
+            <th>Projects</th>
+            <td>
+              <strong>Project Robot2 - micro:bit Robot Face Recognition</strong> (2026): LED numbers, K210/OpenCV face recognition, salted SHA-256, Scrum, Git, reports and demo video.<br>
+              <strong>[Previous project]</strong>: [one-line description and link]. Replace this line with another project.
+            </td>
+          </tr>
+          <tr>
+            <th>Experience</th>
+            <td>
+              <strong>Course projects and lab work</strong>, NUIST/SETU (2024-2026): team projects, lab exercises, equipment sharing and peer review.<br>
+              <strong>[Internship / volunteering / society]</strong>: [role, organisation, dates]. Replace or remove if not applicable.
+            </td>
+          </tr>
+          <tr>
+            <th>Technical skills</th>
+            <td>Python, MicroPython, C/C++ basics, OpenCV, micro:bit, K210, UART, Git, Agile, technical writing, data protection basics.</td>
+          </tr>
+          <tr>
+            <th>Languages</th>
+            <td>English (professional working proficiency), Chinese (native).</td>
+          </tr>
+          <tr>
+            <th>Interests</th>
+            <td>Edge AI, embedded systems, secure IoT, privacy by design, assistive technology, STEM education.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="small muted">
+        The CV is tailored to graduate embedded/IoT roles. It uses the same keywords as the
+        target roles (embedded, edge AI, sensors, Python, C/C++, privacy) and points to evidence
+        in the portfolio. Update the bracketed placeholders before publishing.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        I am open to graduate roles, internships and student collaborations in embedded systems,
+        IoT and edge AI.
+      </p>
+      <div class="link-row">
+        <a href="https://github.com/[username]">GitHub</a>
+        <a href="https://www.linkedin.com/in/[username]/">LinkedIn</a>
+        <a href="mailto:[email]">Email</a>
+        <a href="https://github.com/[username]/ProjectRobot2_2026">Project repository</a>
+      </div>
+      <p class="notice small" style="margin-top:18px;">
+        Privacy note: this portfolio does not publish the face database, participant photos or
+        the protected face records. The face-recognition project is a consenting classroom
+        demonstration, not a surveillance product.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Eadric. Built with HTML and CSS. English-only portfolio; no tracking scripts.</p>
+    </div>
+  </footer>
+</body>
+</html>

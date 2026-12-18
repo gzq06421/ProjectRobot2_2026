@@ -1,0 +1,9 @@
+﻿1594d70|2026-12-18|Eadric| (HEAD -> main)|merge: developer implementation for Sprint 1-3
+bac527f|2026-12-17|Eadric| (developer)|feat(developer): add salted SHA-256 face-data protection and tests
+20b5a64|2026-12-15|Eadric||feat(developer): add OpenCV YuNet/SFace face-recognition testbed
+5ee36fc|2026-12-14|Eadric||merge: scrum-master sprint plan and review records
+76fe3c1|2026-12-13|Eadric||merge: product-owner backlog and user stories
+90004c9|2026-12-12|Eadric||feat(developer): add micro:bit LED number display and K210 integration notes
+d0850cb|2026-12-11|Eadric| (scrum-master)|docs(scrum-master): add sprint plan, reviews and retrospective
+130b895|2026-12-11|Eadric| (product-owner)|docs(product-owner): add product vision, user stories and sprint backlog
+06429df|2026-12-11|Eadric||chore: initialise project repository and structure

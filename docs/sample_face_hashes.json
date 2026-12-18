@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-12-18T10:33:33+00:00",
+  "note": "Only salted hashes are stored; plaintext labels are not kept here.",
+  "records": [
+    {
+      "face_id": 1,
+      "salt": "22418f3d0c090eb443793106f0e20c13",
+      "algorithm": "SHA-256",
+      "hash": "a250d2bc0890d8b84fa8a983728c1b7fd41493c2893ba9ea058b5eda87a3a90b"
+    },
+    {
+      "face_id": 2,
+      "salt": "227dab2639fff0b12dce7ca760f80e76",
+      "algorithm": "SHA-256",
+      "hash": "66c8aceaa0737340345781466ff55e2d51c0528dfebe66c1a453a0fb48f4c3d6"
+    },
+    {
+      "face_id": 3,
+      "salt": "805c89137dbd8f0840565e02b16ef546",
+      "algorithm": "SHA-256",
+      "hash": "c7804beafd1a1ed1339d28f27ca98dce5ba7902972220c74288fecf783ca5c3f"
+    }
+  ]
+}

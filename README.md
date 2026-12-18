@@ -26,6 +26,24 @@ assets/            diagrams and placeholder photos
 video/             video link and recording notes
 ```
 
+## Team and roles
+
+The author acted as Product Owner, Scrum Master and Developer, with one Git branch per role.
+The robot kit was shared with a lab partner because the school has a limited number of kits;
+the partner took part in equipment-sharing sessions and review feedback.
+
+## Deliverables
+
+- Technical Report: `docs/Tech_Report_ProjectRobot2.pdf` (editable source: `.docx`)
+- Socio-Technical Analysis Report: `docs/Socio-Technical_Analysis_Report.pdf`
+- Career Development Plan: `docs/Career_Development_Plan.pdf`
+- Presentation: `docs/ProjectRobot2_Presentation.pptx` (PDF preview also included)
+- Video script and shot list: `docs/Video_Script_and_Shot_List.pdf`
+- Agile workbook: `docs/Agile_Sprint_Backlog_and_Burndown.xlsx`
+- Combined report package: `docs/Combined_Reports.pdf`
+- Online CV and portfolio: `portfolio/index.html`
+- Demo video: `video/README.md`
+
 ## Hardware
 
 - micro:bit v2 robot kit (Tiny:bit Pro course kit)
@@ -45,7 +63,9 @@ python protect_face_data.py --labels "1=Face 1,2=Face 2,3=Face 3" --out face_has
 ```
 
 The micro:bit program is `code/microbit/microbit_display.py`.  The K210
-program is the course TF-card file described in `code/k210/README.md`.
+program is the course TF-card file described in `code/k210/README.md`; copy
+`2.8_face_recog.py` and its model files from the TF card into `code/k210/` if
+the course permits redistribution, then commit them.
 
 ## Links
 
