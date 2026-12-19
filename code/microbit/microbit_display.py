@@ -2,7 +2,9 @@
 # MicroPython for the micro:bit in Project Robot2.
 #
 # Task 1: display the numbers 1, 2 and 3 on the 5x5 LED matrix.
-# Task 2: receive a face number from the K210 / PC over UART and show it.
+# Optional UART test: receive an ASCII digit from the PC or a custom K210 script.
+# The final robot's Task 2 face receiver is microbit_face.py, which parses the
+# shared-course protocol ($08Y01,#, $08N,#, #) and shows the face ID or X.
 #
 # Wiring used by the course kit:
 #   micro:bit P1 (TX) -> optional USB-TTL RXD for monitoring
