@@ -11,12 +11,14 @@ Project Robot2.  The project has three implementation tasks:
 
 ```
 code/
-  microbit/microbit_display.py     micro:bit MicroPython display / UART receiver
+  microbit/microbit_display.py     Task 1 micro:bit display + optional ASCII UART test
+  microbit/microbit_face.py        Task 2 face-ID receiver ($08Yxx,# protocol)
   pc/face_recognition_demo.py      runnable PC testbed (OpenCV YuNet + SFace)
   pc/protect_face_data.py          Task 3 salted hashing utility
   pc/models/                       ONNX models used by the PC testbed
   pc/requirements.txt              Python dependencies
-  k210/README.md                   how to copy / adapt the course K210 program
+  k210/k210_face.py                Task 2 K210 face enrolment + recognition
+  k210/README.md                   K210 models, wiring, protocol and attribution
   tests/test_hash.py               hash unit tests
 docs/                              reports, PPT, Agile spreadsheets
 ```
@@ -34,8 +36,9 @@ Wiring for the simple UART link:
 
 ```
 micro:bit P1 (TX) --> optional USB-TTL RXD (monitor)
-micro:bit P2 (RX) <-- K210 TXD
-GND               --> GND
+micro:bit P2 (RX) <-- K210 IO8 TX
+K210 IO6 RX       <--  micro:bit P1 TX (optional; reserved)
+GND               <--> GND
 ```
 
 ## PC testbed
@@ -83,17 +86,33 @@ plaintext label is not stored there.  The face database still contains the
 biometric templates; in a real deployment those must be encrypted and access
 controlled.  Hashing is not encryption and is not a substitute for a DPIA.
 
-## micro:bit program
+## micro:bit programs
 
-Open `microbit/microbit_display.py` in the micro:bit Python editor, flash it
-and press A to cycle through 1 -> 2 -> 3.  Press B to clear.  The program also
-listens on P2 for an ASCII digit from the K210 or PC.
+For **Task 1**, open `microbit/microbit_display.py` in the micro:bit Python
+editor and flash it.  Press A to cycle through 1 -> 2 -> 3; press B to clear.
+The program also has an optional ASCII UART test receiver on P2.
+
+For **Task 2**, flash `microbit/microbit_face.py` instead.  It parses the
+shared-course protocol from the K210 (`$08Y01,#`, `$08N,#`, `#`) and shows the
+face ID, `X` for an unknown face, and clears the display after four seconds
+without a face.  The two micro:bit programs are separate: do not flash the
+Task 1 program and expect it to display the K210's `$08...` messages.
 
 ## K210 program
 
-See `k210/README.md`.  Copy the course TF-card file `2.8_face_recog.py`, keep
-the course MakeCode project, or add the one-line UART write shown in the
-README if you use the Python receiver.
+The K210 Task 2 program is included as `k210/k210_face.py`.  It follows the
+course demonstration; attribution is recorded in
+`../THIRD_PARTY_NOTICES.md`.  Copy it to the TF card root as `main.py`; the three
+`.kmodel` files must be on the card at the paths listed in `k210/README.md`.  The
+vendor models are not committed.
+
+## Credits
+
+The K210 face-recognition program (`k210/k210_face.py`) and the micro:bit Task 2
+face receiver (`microbit/microbit_face.py`) follow the course demonstration;
+attribution is recorded in `../THIRD_PARTY_NOTICES.md`.  The Task 1
+LED/UART test program, the Task 3 hash utility and tests, and the PC testbed were
+prepared for this submission.
 
 ## Tests
 
@@ -105,6 +124,9 @@ python ../tests/test_hash.py
 ## Licence and attribution
 
 Student project code is released under the MIT licence (see the repository
-LICENSE).  OpenCV, the ONNX models, micro:bit MicroPython, MaixPy/K210 and the
-Yahboom course kit remain under their own licences.  The face models are from
-OpenCV Zoo (Apache-2.0); cite them in the report.
+LICENSE).  The adapted K210/micro:bit face-recognition code is used with
+attribution; see `../THIRD_PARTY_NOTICES.md`.  OpenCV, the ONNX models, micro:bit
+MicroPython, MaixPy/K210, the Yahboom course kit and the vendor `.kmodel` files
+remain under their own licences.  The face models are from OpenCV Zoo
+(Apache-2.0); cite them
+in the report.

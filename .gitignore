@@ -11,8 +11,14 @@ code/pc/*.npy
 code/pc/*.npz
 *.pkl
 
-# Large downloaded models
+# Large downloaded models and vendor K210 models
 code/pc/models/*.onnx
+*.kmodel
+*.smodel
+
+# K210 face-feature database (biometric data) - never commit
+code/k210/faces.json
+faces.json
 
 # Office temp files
 ~$*
