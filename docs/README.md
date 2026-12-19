@@ -18,9 +18,12 @@ This folder contains the written submission and the Agile artefacts.
 | `git_log_formatted.txt` | Git commit table |
 | `agile/` | User stories, sprint plan, review and retrospective notes |
 
-The course K210 file `2.8_face_recog.py` should be copied from the TF card into
-`code/k210/` if the course permits it. The protected face database and
-`face_hashes.json` are deliberately excluded from the repository.
+The Task 2 K210 and micro:bit face-recognition programs are included as
+`code/k210/k210_face.py` and `code/microbit/microbit_face.py`; they follow the
+course demonstration, with attribution recorded in
+`THIRD_PARTY_NOTICES.md`. The vendor `.kmodel` files, the K210 face-feature
+database (`faces.json`) and `face_hashes.json` are deliberately excluded from
+the repository.
 
 The Technical Report, Socio-Technical Report and Career Development Plan are in
 English for submission. The only Chinese content is the NUIST/SETU logo on the

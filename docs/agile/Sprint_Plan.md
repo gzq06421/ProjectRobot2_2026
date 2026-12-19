@@ -12,7 +12,7 @@ Three 3-day sprints, 11-19 December 2026.  Final submission: 20 December 2026.
 
 A ten-minute stand-up each day answered three questions: what was completed
 since the last stand-up, what will be done next, and what is blocking progress.
-Because the robot kit was shared with a lab partner, the stand-up also confirmed
+Because the robot kit was a course kit, the stand-up also confirmed
 the equipment slot for the next day.
 
 ## Branch strategy

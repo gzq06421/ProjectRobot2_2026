@@ -41,7 +41,7 @@ trimmed the video to five minutes.
 - Short sprints produced a demonstrable increment every three days.
 - The Project 4 robot platform was reused, so the team could focus on the new
   vision and data-protection functions.
-- The lab partner's review caught practical issues such as backlight and cable
+- The review caught practical issues such as backlight and cable
   labels.
 
 **What to improve**

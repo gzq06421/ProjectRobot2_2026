@@ -1,4 +1,4 @@
-﻿# Project Robot2: Using Agile with micro:bit Robot - Face Recognition
+# Project Robot2: Using Agile with micro:bit Robot - Face Recognition
 
 Project Semester 5 coursework.  The project extends the micro:bit robot from
 Project 4 with three functions:
@@ -16,8 +16,8 @@ burndown charts.
 ## Repository structure
 
 ```
-code/microbit/     micro:bit MicroPython display and UART receiver
-code/k210/         instructions for the course K210 face-recognition program
+code/microbit/     micro:bit Task 1 display and Task 2 face receiver
+code/k210/         K210 Task 2 face-recognition program and model notes
 code/pc/           OpenCV testbed and the salted SHA-256 utility
 code/tests/        hash unit tests
 docs/              reports, presentation, video script and Agile artefacts
@@ -26,11 +26,12 @@ assets/            diagrams and placeholder photos
 video/             video link and recording notes
 ```
 
-## Team and roles
+## Roles
 
-The author acted as Product Owner, Scrum Master and Developer, with one Git branch per role.
-The robot kit was shared with a lab partner because the school has a limited number of kits;
-the partner took part in equipment-sharing sessions and review feedback.
+This is an individual coursework submission. The author acted as Product Owner, Scrum Master
+and Developer, with one Git branch per role. The robot kit and the course demonstration were
+used for the project. The Task 2 K210/micro:bit programs follow the course demonstration;
+attribution is recorded in `THIRD_PARTY_NOTICES.md`.
 
 ## Deliverables
 
@@ -62,10 +63,21 @@ python face_recognition_demo.py run --threshold 0.40
 python protect_face_data.py --labels "1=Face 1,2=Face 2,3=Face 3" --out face_hashes.json
 ```
 
-The micro:bit program is `code/microbit/microbit_display.py`.  The K210
-program is the course TF-card file described in `code/k210/README.md`; copy
-`2.8_face_recog.py` and its model files from the TF card into `code/k210/` if
-the course permits redistribution, then commit them.
+The Task 1 micro:bit program is `code/microbit/microbit_display.py`.  The Task 2
+K210 program is `code/k210/k210_face.py` (follows the course demonstration; see
+`THIRD_PARTY_NOTICES.md`).  Copy it to the TF card
+root as `main.py`; the three vendor `.kmodel` files listed in
+`code/k210/README.md` must be on the card.  The Task 2 micro:bit receiver is
+`code/microbit/microbit_face.py`; flash it for the face-recognition demo.  The
+vendor `.kmodel` files are not committed.
+
+## Credits
+
+The Task 2 K210/micro:bit face-recognition programs (`code/k210/k210_face.py` and
+`code/microbit/microbit_face.py`) follow the course demonstration; attribution is
+recorded in `THIRD_PARTY_NOTICES.md`.  The Task 1 LED/UART test
+program, Task 3 hash utility and tests, OpenCV testbed, reports, PPT, video
+script, Agile workbook and portfolio were prepared for this submission.
 
 ## Links
 

@@ -1,21 +1,28 @@
-﻿* d5ab641 (HEAD -> main) docs: refresh combined report package
-* eb58a25 docs: clarify final documentation commits in the report
-* f0e26af docs: polish presentation layout and speaker notes
-* ec73459 docs: add reports, presentation, video script and portfolio
-*   055c877 merge: developer implementation for Sprint 1-3
+﻿*   2bdb261 (HEAD -> main, origin/main) merge: rewritten K210 face recognition and micro:bit receiver
 |\  
-| * fcb5aed (developer) feat(developer): add salted SHA-256 face-data protection and tests
+| * a9227d0 (origin/developer, developer) feat(developer): add rewritten K210 face recognition and micro:bit receiver
+* | 6c8da9a docs: add SETU ID to reports and presentation
+* | ba612e5 docs: remove internal placeholder note from published portfolio
+* | c8a932c docs: add GitHub commit history screenshot to the report
+* | 1b9f9a1 (tag: v1.0) docs: fill portfolio education and project details
+* | 24b7574 docs: update student identity, links and Git history
+* | d5ab641 docs: refresh combined report package
+* | eb58a25 docs: clarify final documentation commits in the report
+* | f0e26af docs: polish presentation layout and speaker notes
+* | ec73459 docs: add reports, presentation, video script and portfolio
+* | 055c877 merge: developer implementation for Sprint 1-3
+|\| 
+| * fcb5aed feat(developer): add salted SHA-256 face-data protection and tests
 | * f1ffa10 feat(developer): add OpenCV YuNet/SFace face-recognition testbed
+| * b825a44 feat(developer): add micro:bit LED number display and K210 integration notes
 * |   1daea1e merge: scrum-master sprint plan and review records
 |\ \  
-* \ \   41850e3 merge: product-owner backlog and user stories
-|\ \ \  
-| | | * b825a44 feat(developer): add micro:bit LED number display and K210 integration notes
-| |_|/  
-|/| |   
-| | * d5d2059 (scrum-master) docs(scrum-master): add sprint plan, reviews and retrospective
+| * | d5d2059 (origin/scrum-master, scrum-master) docs(scrum-master): add sprint plan, reviews and retrospective
+| |/  
+* |   41850e3 merge: product-owner backlog and user stories
+|\ \  
 | |/  
 |/|   
-| * eab8941 (product-owner) docs(product-owner): add product vision, user stories and sprint backlog
+| * eab8941 (origin/product-owner, product-owner) docs(product-owner): add product vision, user stories and sprint backlog
 |/  
 * a555bed chore: initialise project repository and structure
