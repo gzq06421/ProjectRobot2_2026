@@ -3,7 +3,7 @@
 - **Title:** Project Robot2 - Using Agile with micro:bit Robot - Face Recognition
 - **Length:** 5 minutes or less
 - **Language:** English only
-- **Bilibili URL:** [Bilibili video URL]
+- **Bilibili URL:** <https://www.bilibili.com/video/BV1kqUHzTEc3>
 - **Local script:** ../docs/Video_Script_and_Shot_List.pdf
 
 The video should show the robot setup, the LED numbers, the three faces with the matching LED

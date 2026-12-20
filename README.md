@@ -82,10 +82,8 @@ script, Agile workbook and portfolio were prepared for this submission.
 ## Links
 
 - GitHub repository: <https://github.com/gzq06421/ProjectRobot2_2026>
-- Demo video: <[Bilibili video URL]>
+- Demo video: <https://www.bilibili.com/video/BV1kqUHzTEc3>
 - Portfolio: <https://gzq06421.github.io/ProjectRobot2_2026/portfolio/>
-
-Replace the bracketed placeholders before submission.
 
 ## Licence
 

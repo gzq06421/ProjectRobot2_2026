@@ -16,15 +16,13 @@ database or participant data.
 The relative links in `index.html` point to `../assets/` and `../docs/`, so publishing from the
 repository root is required for the images and the report links to work.
 
-## Replace before publishing
+## Current links
 
-- `[Bilibili video URL]` in the project section.
-- `[year]` in the education section.
-- `[Previous project]` and `[Internship / volunteering / society]`.
-- The robot photo placeholder in `../assets/photos/photo_robot_setup.png`.
-- The name, degree and dates if your details differ.
+- Demo video: <https://www.bilibili.com/video/BV1kqUHzTEc3>
+- Robot setup photo and demonstration images are in `../assets/photos/`.
+- The name, degree and dates are set for Zhiqi Geng.
 
-The GitHub and email links are already set to `gzq06421` and `1923262754@qq.com`.
+The GitHub and email links are set to `gzq06421` and `1923262754@qq.com`.
 
 Do not add participants' faces, the face database, the protected JSON with real names or
 anything you do not have permission to publish.
